@@ -74,12 +74,14 @@ Questions you got lost on. Redo these before the exam.
 
 ## Mock exams
 
-Do these **after** Topics 1–19. Both are built from the tutorial and sample-exam questions with new numbers and twists. 2 hours, closed book, no formula sheet.
+Do these **after** the examinable topics. All four are built from the tutorial and sample-exam questions with new numbers and twists. 2 hours, closed book, no formula sheet.
 
 | Mock | Done |
 |---|---|
 | [Mock Exam 1](mock/midterm-1.md) (same layout as the sample exam) | ☐ |
 | [Mock Exam 2](mock/midterm-2.md) (follows the official exam topic list exactly) | ☐ |
+| [Mock Exam 3](mock/midterm-3.md) (official Q1–Q6 layout, new functions) | ☐ |
+| [Mock Exam 4](mock/midterm-4.md) (official Q1–Q6 layout, sheet-style twists) | ☐ |
 
 ## Skip / skim (no tutorial question touches these)
 

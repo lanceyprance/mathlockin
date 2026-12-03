@@ -17,6 +17,7 @@ The official exam-info sheet came out. **Skip Topics 15, 18, 19 (not examined).*
 | Thu evening | Write the whole [formula sheet](formula-sheet.md) from memory, check it, rewrite what you missed. | 1 h | ☐ |
 | Fri morning | [Mock 2](mock/midterm-2.md), timed 2 h. It follows the official Q1–Q6 list exactly. Mark it. | 2.5 h | ☐ |
 | Fri afternoon | Fix Mock 2 mistakes. Read the method table at the end of each examinable topic. | 1.5 h | ☐ |
+| Spare time? | [Mock 3](mock/midterm-3.md) and [Mock 4](mock/midterm-4.md). No time for a full mock? Do just Q4 and Q5 from each: the most mechanical marks. | 2 h each | ☐ |
 | Fri evening | Formula sheet from memory once more. **Stop by 8 pm. Sleep.** | 0.5 h | ☐ |
 | **Sat 5 Dec** | Exam **13:00, Blackrock Exam Centre**. Morning: formulas once, eat, leave early. Non-programmable calculator. | | |
 

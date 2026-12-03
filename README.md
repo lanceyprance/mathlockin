@@ -6,7 +6,7 @@ Start at **[TOPICS.md](TOPICS.md)** (progress tracker). Day-by-day plan to the e
 
 - Formulas you must know by heart (there is **no** formula sheet in this exam): **[formula-sheet.md](formula-sheet.md)**
 - Questions I asked: **[questions-asked.md](questions-asked.md)**
-- Mock exams: **[Mock 1](mock/midterm-1.md)** · **[Mock 2](mock/midterm-2.md)**
+- Mock exams: **[Mock 1](mock/midterm-1.md)** · **[Mock 2](mock/midterm-2.md)** · **[Mock 3](mock/midterm-3.md)** · **[Mock 4](mock/midterm-4.md)**
 - Practice site (if GitHub Pages is on): `index.html` reads the `questions/` and `mock/` md files directly.
 
 ## The exam
