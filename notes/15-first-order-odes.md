@@ -1,5 +1,7 @@
 # Topic 15: First order ODEs (separable and linear)
 
+> ⛔ **Not examined in the 2026 final** (see [exam-info.md](../exam-info.md)). Skip this topic.
+
 Tutorial questions: Sheet 5 Q1, Q2
 
 Notes pages: 103 to 113 (§8.1 to §8.3)

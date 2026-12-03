@@ -1,5 +1,7 @@
 # Topic 18: Variation of parameters
 
+> ⛔ **Not examined in the 2026 final** (see [exam-info.md](../exam-info.md)). Skip this topic.
+
 Tutorial questions: Sheet 5 Q6
 
 Notes pages: 121 to 124 (§8.4.3)

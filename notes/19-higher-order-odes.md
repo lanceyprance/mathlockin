@@ -1,5 +1,7 @@
 # Topic 19: Higher order linear ODEs (constant coefficients)
 
+> ⛔ **Not examined in the 2026 final** (see [exam-info.md](../exam-info.md)). Skip this topic.
+
 Tutorial questions: Sheet 5 Q7, Q8
 
 Notes pages: 124 to 130 (§8.5, §8.6)

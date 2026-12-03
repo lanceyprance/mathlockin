@@ -1,5 +1,7 @@
 # Topic 18: End-of-topic test
 
+> ⛔ **Not examined in the 2026 final** (see [exam-info.md](../exam-info.md)). Skip this topic.
+
 Try each question first.
 Then click to check.
 

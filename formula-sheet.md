@@ -79,13 +79,12 @@ $f_{xy} = f_{yx}$ (Clairaut).
 - Two constraints: $\nabla f = \lambda \nabla g_1 + \mu \nabla g_2$, $g_1 = c_1$, $g_2 = c_2$.
 - Plug all solutions into f. Biggest = max, smallest = min.
 
-## ODEs (Topics 15–19)
+## Second order ODEs (Topics 16, 17)
 
-- Separable $y' = h(x)g(y)$: $\int \frac{dy}{g(y)} = \int h(x)\,dx$.
-- Linear $y' + p(x)y = q(x)$: integrating factor $G = e^{\int p\,dx}$, then $(Gy)' = Gq$.
+- ~~First order ODEs (separable, linear)~~: **not examined.**
 - $ay'' + by' + cy = 0$, roots of $ar^2 + br + c = 0$:
   - two real roots: $y = C_1e^{r_1x} + C_2e^{r_2x}$
   - double root: $y = (C_1 + C_2x)e^{rx}$
   - $r = k \pm i\omega$: $y = e^{kx}(C_1\cos\omega x + C_2\sin\omega x)$
 - Non-homogeneous: $y = y_h + y_p$. Guess $y_p$ from the table (Topic 17). Multiply the guess by x if it already solves the homogeneous equation.
-- Variation of parameters: $u_1'y_1 + u_2'y_2 = 0$, $u_1'y_1' + u_2'y_2' = f/a$.
+- ~~Variation of parameters, n-th order ODEs~~: **not examined.**

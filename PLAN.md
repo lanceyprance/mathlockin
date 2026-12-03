@@ -6,7 +6,36 @@
 
 Tick each day off by changing `☐` to `✅`.
 
+## ⏰ Final 48 hours (Thu 3 – Fri 4 Dec)
+
+The official exam-info sheet came out. **Skip Topics 15, 18, 19 (not examined).** Topics 2 and 12 are skim only. See [exam-info.md](exam-info.md).
+
+| When | Do | Time | Done |
+|---|---|---|---|
+| Thu morning | **Sample exam**, timed 2 h, closed book. (Already done? Do [Mock 1](mock/midterm-1.md) instead.) Mark it. | 2.5 h | ☐ |
+| Thu afternoon | Fix every lost mark. Then do Part A **closed book** for the big-mark topics: [5](questions/05-chain-rule.md), [6](questions/06-implicit-differentiation.md), [8](questions/08-gradient-directional.md), [13](questions/13-critical-points-nvar.md), [14](questions/14-lagrange.md), [17](questions/17-undetermined-coefficients.md). | 3 h | ☐ |
+| Thu evening | Write the whole [formula sheet](formula-sheet.md) from memory, check it, rewrite what you missed. | 1 h | ☐ |
+| Fri morning | [Mock 2](mock/midterm-2.md), timed 2 h. It follows the official Q1–Q6 list exactly. Mark it. | 2.5 h | ☐ |
+| Fri afternoon | Fix Mock 2 mistakes. Read the method table at the end of each examinable topic. | 1.5 h | ☐ |
+| Fri evening | Formula sheet from memory once more. **Stop by 8 pm. Sleep.** | 0.5 h | ☐ |
+| **Sat 5 Dec** | Exam **13:00, Blackrock Exam Centre**. Morning: formulas once, eat, leave early. Non-programmable calculator. | | |
+
+**Short on time? Priority order** (the most marks for the least work):
+
+1. Q4 gradient / directional derivative ([Topic 8](notes/08-gradient-directional.md)): fully mechanical, a whole question.
+2. Q5 tangent plane + critical points ([9](notes/09-tangent-lines-planes.md), [11](notes/11-critical-points-2var.md), [13](notes/13-critical-points-nvar.md)).
+3. Q2 partials + chain rule ([4](notes/04-partial-derivatives.md), [5](notes/05-chain-rule.md)).
+4. Q6b second order ODE ([16](notes/16-second-order-homogeneous.md), [17](notes/17-undetermined-coefficients.md)).
+5. Q3 implicit, Jacobian, % error ([6](notes/06-implicit-differentiation.md), [10](notes/10-hessian-jacobian.md), [7](notes/07-errors-linear-approx.md)).
+6. Q1 domain + limits ([1](notes/01-sets-domains.md), [3](notes/03-limits-continuity.md)).
+7. Q6a Lagrange ([14](notes/14-lagrange.md)): the hardest, but partial credit for method.
+
+⚠️ **Easy parts get no partial credit** (right or wrong only). Slow down on domains, partial derivatives, gradients and tangent planes. Check signs and make v a unit vector.
+
 ---
+
+## The original 4-week plan (for reference)
+
 
 ## Week 1: Chapters 1–2 (functions, limits, partials)
 
