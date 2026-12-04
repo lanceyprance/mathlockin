@@ -82,6 +82,7 @@ Do these **after** the examinable topics. All four are built from the tutorial a
 | [Mock Exam 2](mock/midterm-2.md) (follows the official exam topic list exactly) | ☐ |
 | [Mock Exam 3](mock/midterm-3.md) (official Q1–Q6 layout, new functions) | ☐ |
 | [Mock Exam 4](mock/midterm-4.md) (official Q1–Q6 layout, sheet-style twists) | ☐ |
+| [Mock 5: Diagnostic Sheet](mock/midterm-5.md) (24 short questions, one per exam question type: shows exactly what to redo) | ☐ |
 
 ## Skip / skim (no tutorial question touches these)
 
