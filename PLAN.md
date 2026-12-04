@@ -20,7 +20,7 @@ The official exam-info sheet came out. **Skip Topics 15, 18, 19 (not examined).*
 | Spare time? | [Mock 3](mock/midterm-3.md) and [Mock 4](mock/midterm-4.md). No time for a full mock? Do just Q4 and Q5 from each: the most mechanical marks. | 2 h each | ☐ |
 | Fri evening | Formula sheet from memory once more. **Stop by 8 pm. Sleep.** | 0.5 h | ☐ |
 | Fri night | [Q6 lesson](q6-tonight.md), 30 min. Then sleep. | 0.5 h | ☐ |
-| Sat morning | [Q6 morning drill](mock/midterm-7.md), 60 min max. Then formulas once and leave. | 1 h | ☐ |
+| Sat morning | [Q6 morning drill](mock/midterm-7.md), 60 min max. Then the [cheatsheet](cheatsheet.md) twice, covering the right-hand columns. Leave early. | 1.5 h | ☐ |
 | **Sat 5 Dec** | Exam **13:00, Blackrock Exam Centre**. Morning: formulas once, eat, leave early. Non-programmable calculator. | | |
 
 **Short on time? Priority order** (the most marks for the least work):
