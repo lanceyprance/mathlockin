@@ -84,6 +84,7 @@ Do these **after** the examinable topics. All four are built from the tutorial a
 | [Mock Exam 4](mock/midterm-4.md) (official Q1–Q6 layout, sheet-style twists) | ☐ |
 | [Mock 6: Predicted Exam](mock/midterm-6.md) (built part for part on the sample exam + the exam-info topic list: the closest to tomorrow) | ☐ |
 | [Mock 7: Q6 Morning Drill](mock/midterm-7.md) (Lagrange + ODEs only, 60 min, for exam morning; lesson first: [q6-tonight.md](q6-tonight.md)) | ☐ |
+| [Mock 8: Lagrange Drill](mock/midterm-8.md) (9 Lagrange patterns, 40 min) | ☐ |
 | [Mock 5: Diagnostic Sheet](mock/midterm-5.md) (24 short questions, one per exam question type: shows exactly what to redo) | ☐ |
 
 ## Skip / skim (no tutorial question touches these)
